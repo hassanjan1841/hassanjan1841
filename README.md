@@ -1,46 +1,25 @@
-<h1 align="center">Hi 👋, I'm Hassan Jan</h1>
-<h3 align="center">A passionate MERN Stack Developer from Pakistan</h3>
+# Hi, I'm Hassan Jan
 
-- 🔭 I’m currently working on [Online Schooling System](https://gulshan-management-system.vercel.app/)
+I'm a full-stack developer who builds and finishes SaaS products with Next.js, NestJS and Supabase. I work on the interface, the database and deployment, and I add AI features and voice agents.
 
-- 🌱 I’m currently learning **MERN Stack with advanced Technologies**
+I'm also a partner at Code Concept, where I manage projects and help with development.
 
-- 👨‍💻 All of my projects are available at [https://hassanjan-portfolio.vercel.app/work](https://hassanjan-portfolio.vercel.app/work)
+## Selected work
 
-- 📝 I regularly write articles on [https://hassanjan-portfolio.vercel.app/blogs](https://hassanjan-portfolio.vercel.app/blogs)
+- **[Voxtell AI](https://voxtell.ai)**: a voice AI platform for phone calls. I built Next.js and TypeScript interfaces and connected them to the backend with tRPC.
+- **[DrawLayouts](https://drawlayouts.com)**: a tool for planning land and lots. I work on its AI page builder and Stripe integration.
+- **[Accurack](https://accurack.ai)**: an inventory SaaS for many businesses. I built React dashboards and NestJS APIs that keep each customer's data separate.
 
-- 💬 Ask me about **React, MongoDB, Node.js, Express.js, Laravel, Next.js, PHP, JavaScript,**
+## What I can help with
 
-- 📫 How to reach me **hijani29714@gmail.com**
+- **SaaS apps:** build a new product, or fix and finish one you already have.
+- **Supabase security:** check row level security, so users only see their own data. I can send a sample report from a demo app.
+- **AI and voice agents:** connect tools like Vapi, Twilio and Gemini to your product.
 
-- 📄 Know about my experiences [https://hassanjan-portfolio.vercel.app/resume](https://hassanjan-portfolio.vercel.app/resume)
+**Main tools:** TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, Supabase, Prisma, Docker, AWS
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hassan-jan-41b711191" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hassan-jan-41b711191" height="30" width="40" /></a>
-</p>
+## Contact
 
-## Languages & Tools
+Tell me what you are building and where you are stuck.
 
-<table>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://img.icons8.com/fluent-systems-filled/512/FFFFFF/nextjs.png" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bootstrap_logo.svg/2560px-Bootstrap_logo.svg.png" width="40"/></td>
-    <td><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" width="40"/></td>
-    <td><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40"/></td>
-  </tr>
-</table>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hassanjan1841&show_icons=true&locale=en&layout=compact" alt="hassanjan1841" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hassanjan1841&show_icons=true&locale=en" alt="hassanjan1841" /></p>
-<p><img src="http://github-readme-streak-stats.herokuapp.com?user=hassanjan1841" alt="hassanjan1841" /></p>
-i want you to edit this readme and make it more professional look , do research for what professional readme is like and then create complete readme so i can copy pas
+[Website](https://hassanjan.dev) · [LinkedIn](https://www.linkedin.com/in/hassanjan-k/) · [Email](mailto:hijani29714@gmail.com)
